@@ -4,7 +4,6 @@ This is the go-to place for all things halophiles.
 * [[Methods]]
 * [[Publications]]
 * [[Datasets]]
-* [[Tools]]
 * [[GeneTools]]
 * [[Resources]]
 
