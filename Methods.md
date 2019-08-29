@@ -6,7 +6,7 @@
 
 #### _Haloferax volcanii_ 
 * [HvCA]()
-* [18% YPC]()
+* [18% YPC](https://github.com/halophiles/halowiki/raw/master/Hfx%20YPC18%25.doc)
 * [Glucose minimal medium]()
 
 #### _Halobacterium salinarum_ 
