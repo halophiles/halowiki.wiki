@@ -2,9 +2,9 @@
 This is the go-to place for all things halophiles. 
 
 * [[Methods]]
-* [Publications]()
-* [Datasets]()
-* [Tools]()
-* [GeneTools]()
-* [Resources]()
+* [[Publications]]
+* [[Datasets]]
+* [[Tools]]
+* [[GeneTools]]
+* [[Resources]]
 
