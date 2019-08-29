@@ -10,8 +10,8 @@
 * [Glucose minimal medium]()
 
 #### _Halobacterium salinarum_ 
-* [Complete medium (CM)]()
-* [Complete defined medium (CDM)]([Schmid et al., 2009](https://www.embopress.org/doi/full/10.1038/msb.2009.40))
+* [Complete medium (CM)](https://github.com/halophiles/halowiki/raw/master/Hbt%20sal%20CM.doc)
+* [Complete defined medium (CDM)](https://github.com/halophiles/halowiki/raw/master/Hbt%20sal%20CDM.doc)([Schmid et al., 2009](https://www.embopress.org/doi/full/10.1038/msb.2009.40))
 
 #### _Haloarcula hispanica_
 * []()
@@ -20,6 +20,9 @@
 
 <details>
 <summary>Transformation protocols</summary>
+#### _Haloferax volcanii
+
+#### _Halobacterium salinarum_
 
 </details>
 
