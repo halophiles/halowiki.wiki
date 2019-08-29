@@ -2,16 +2,16 @@
 
 ## Experimental methods
 <details>
-<summary>Media formulations</summary>
+<summary>Media formulations (click the arrow to expand)</summary>
 
 #### _Haloferax volcanii_ 
 * [HvCA]()
 * [18% YPC]()
 * [Glucose minimal medium]()
 
-####_Halobacterium salinarum_ 
+#### _Halobacterium salinarum_ 
 * [Complete medium (CM)]()
-* [Complete defined medium (CDM)]()
+* [Complete defined medium (CDM)]([Schmid et al., 2009](https://www.embopress.org/doi/full/10.1038/msb.2009.40))
 
 #### _Haloarcula hispanica_
 * []()
@@ -23,10 +23,16 @@
 
 </details>
 
-### Genomic DNA extraction
+<details>
+<summary>Genomic DNA extraction</summary>
+
+</details>
 
 ## Computational analysis methods
 
-### Whole genome resequencing
+<details>
+<summary>Whole genome resequencing</summary
+
+</details>
 
 ### 
