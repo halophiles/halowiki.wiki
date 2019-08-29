@@ -1,5 +1,5 @@
-# Welcome to the halowiki homepage!
-This is the go-to place for all things halophiles. ![Halowiki image](https://github.com/halophiles/halowiki/blob/master/saltplate_crop_small.jpg)
+# Welcome to the halowiki homepage! ![Halowiki image](https://github.com/halophiles/halowiki/blob/master/saltplate_crop_small.jpg)
+This is the go-to place for all things halophiles. 
 
 * [Methods]()
      * [Computational]()
