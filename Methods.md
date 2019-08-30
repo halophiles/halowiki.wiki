@@ -33,7 +33,9 @@
 
 <details>
 <summary>Whole genome resequencing</summary>
-Because of the high polyploidy of halophiles, many mutants may retain a wild type copy of a gene to be knocked out. This wild type copy may not be detectable by PCR but is by WGS. 
+#### A sensitive method to detect remaining wild type copy in knockout strains. 
+* More sensitive than PCR. 
+* Required to ensure no second site suppressor mutations.
 * See [Zaretsky et al., 2019](https://www.frontiersin.org/articles/10.3389/fmicb.2019.01367/full) for a recent example of strain validation by WGS.
 * Corresponding [code repository on GitHub](https://github.com/amyschmid/aglB-WGS-growth) for data analysis code using the [_breseq_](http://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/documentation/) package.
 
