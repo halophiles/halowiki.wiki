@@ -1,6 +1,6 @@
 # Gene-centric list of tools
 
-## [Deletion list]()
+## [_Hfx. volcanii_ gene knockout strain list]()
 
 ## Annotation databases
 
