@@ -1,6 +1,6 @@
 ## Experimental methods
 <details>
-<summary>Media formulations (click the arrow to expand)</summary>
+<summary>Media</summary>
 
 #### _Haloferax volcanii_ 
 * [HvCA](https://github.com/halophiles/halowiki/raw/master/Hfx_HvCA.docx)
