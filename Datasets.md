@@ -8,7 +8,8 @@
 
 ## Proteomics datasets
 
-### [_Haloferax volcanii_]()
+### [_Haloferax volcanii_ Archaeal Proteome Project (ArcPP)](https://github.com/StSchulze/ArcPP)
 
-### [_Halobacterium salinarum_]()
+### [_Halobacterium salinarum_ Peptide Atlas](http://www.peptideatlas.org/builds/halo/index.php)
+* [Van et al., 2008](https://pubs.acs.org/doi/full/10.1021/pr800031f)
 
