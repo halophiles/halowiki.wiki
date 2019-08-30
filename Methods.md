@@ -33,6 +33,7 @@
 
 <details>
 <summary>Whole genome resequencing</summary>
+
 #### A sensitive method to detect remaining wild type copy in knockout strains. 
 * More sensitive than PCR. 
 * Required to ensure no second site suppressor mutations.
