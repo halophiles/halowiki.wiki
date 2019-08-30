@@ -18,10 +18,10 @@
 
 <details>
 <summary>Transformation protocols</summary>
+
 #### [_Haloferax volcanii_]()
 
 #### [_Halobacterium salinarum_](https://github.com/halophiles/halowiki/raw/master/Hbt%20Transformation.doc)
-
 </details>
 
 <details>
@@ -36,7 +36,7 @@
 
 #### A sensitive method to detect remaining wild type copy in knockout strains. 
 * More sensitive than PCR. 
-* Required to ensure no second site suppressor mutations.
+* Also detects second site suppressor mutations that arise when attempting to knock out essential genes
 * See [Zaretsky et al., 2019](https://www.frontiersin.org/articles/10.3389/fmicb.2019.01367/full) for a recent example of strain validation by WGS.
 * Corresponding [code repository on GitHub](https://github.com/amyschmid/aglB-WGS-growth) for data analysis code using the [_breseq_](http://barricklab.org/twiki/pub/Lab/ToolsBacterialGenomeResequencing/documentation/) package.
 
