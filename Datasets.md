@@ -8,7 +8,7 @@
 
 ## Proteomics datasets
 
-### [_Haloferax volcanii_]
+### _Haloferax volcanii_
 * [Archaeal Proteome Project (ArcPP)](https://github.com/StSchulze/ArcPP)
 * [SILAC quantitative proteomics, McMillian et al., 2018](https://onlinelibrary.wiley.com/doi/full/10.1111/1462-2920.14014)
 
