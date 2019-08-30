@@ -1,5 +1,5 @@
 # Welcome to the halowiki homepage!
-<sub>Photo credit: Amy Sheck, North Carolina School of Science and Mathematics</sub> ![Halowiki image](https://github.com/halophiles/halowiki/blob/master/saltplate_crop_small.jpg)
+![Halowiki image](https://github.com/halophiles/halowiki/blob/master/saltplate_crop_small.jpg)
 
 This is the go-to place for all things halophiles. 
 
@@ -9,3 +9,4 @@ This is the go-to place for all things halophiles.
 * [[GeneTools]]
 * [[Resources]]
 
+<sub>Photo credit: Amy Sheck, North Carolina School of Science and Mathematics</sub> 
