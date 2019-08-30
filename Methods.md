@@ -17,7 +17,7 @@
 </details>
 
 <details>
-<summary>Transformation protocols</summary>
+<summary>Transformation</summary>
 
 #### [_Haloferax volcanii_]()
 
