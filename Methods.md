@@ -1,5 +1,3 @@
-# Halophile methods page
-
 ## Experimental methods
 <details>
 <summary>Media formulations (click the arrow to expand)</summary>
