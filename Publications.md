@@ -25,6 +25,21 @@ Background Haloferax volcanii is an easily culturable moderate halophile that gr
 ----
 ## Methods
 
+*In vitro Analysis of Ubiquitin-like Protein Modification in Archaea*<br/>
+Fu, Xian; Adams, Zachary; Maupin-Furlow, Julie A.<br/>
+**2018**<br/>
+Bio-protocol 8(10)<br/>
+10.21769/BioProtoc.2845
+<details>
+<summary>Abstract and Links</summary>
+
+[Link to Publication](https://doi.org/10.21769/BioProtoc.2845)<br/>
+[Citation](https://github.com/halophiles/halowiki//tree/master/publications/Methods/Fu2018Bioprotocol.ris)<br/>
+The ubiquitin-like (Ubl) protein is widely distributed in Archaea and involved in many cellular pathways. A well-established method to reconstitute archaeal Ubl protein conjugation in vitro is important to better understand the process of archaeal Ubl protein modification. This protocol describes the in vitro reconstitution of Ubl protein modification and following analysis of this modification in Haloferax volcanii, a halophilic archaeon serving as the model organism.<br/>
+</details><br/>
+
+---
+
 *Development of Additional Selectable Markers for the Halophilic Archaeon Haloferax volcanii Based on the leuB and trpA Genes*<br/>
 Allers, Thorsten; Ngo, Hien-Ping; Mevarech, Moshe; Lloyd, Robert G.<br/>
 **2004**<br/>
@@ -59,17 +74,17 @@ Two new Haloferax-Escherichia shuttle vectors are described, pMDS20 and pMLH3. T
 ----
 ## Others
 
-*The Primary Antisense Transcriptome of *<br/>
-de Almeida JPP; Vêncio RZN; Lorenzetti APR; Caten FT; Gomes-Filho JV; Koide T<br/>
+*The Primary Antisense Transcriptome of Halobacterium salinarum NRC-1*<br/>
+de Almeida, P. João; Vêncio, Z. N. Ricardo; Lorenzetti, P. R. Alan; ten-Caten, Felipe; Gomes-Filho, V. José; Koide, Tie<br/>
 **2019**<br/>
-Genes (Basel) 10(4)<br/>
+Genes 10(4)<br/>
 10.3390/genes10040280
 <details>
 <summary>Abstract and Links</summary>
 
-[Link to Publication](https://ncbi.nlm.nih.gov/pubmed/30959844)<br/>
-[Citation]()<br/>
-Antisense RNAs (asRNAs) are present in diverse organisms and play important roles in gene regulation. In this work, we mapped the primary antisense transcriptome in the halophilic archaeon <br/>
+[Link to Publication](https://www.mdpi.com/2073-4425/10/4/280)<br/>
+[Citation](https://github.com/halophiles/halowiki//tree/master/publications/Others/deAlmeida2019Genes.ris)<br/>
+Antisense RNAs (asRNAs) are present in diverse organisms and play important roles in gene regulation. In this work, we mapped the primary antisense transcriptome in the halophilic archaeon Halobacterium salinarum NRC-1. By reanalyzing publicly available data, we mapped antisense transcription start sites (aTSSs) and inferred the probable 3&prime; ends of these transcripts. We analyzed the resulting asRNAs according to the size, location, function of genes on the opposite strand, expression levels and conservation. We show that at least 21% of the genes contain asRNAs in H. salinarum. Most of these asRNAs are expressed at low levels. They are located antisense to genes related to distinctive characteristics of H. salinarum, such as bacteriorhodopsin, gas vesicles, transposases and other important biological processes such as translation. We provide evidence to support asRNAs in type II toxin&ndash;antitoxin systems in archaea. We also analyzed public Ribosome profiling (Ribo-seq) data and found that ~10% of the asRNAs are ribosome-associated non-coding RNAs (rancRNAs), with asRNAs from transposases overrepresented. Using a comparative transcriptomics approach, we found that ~19% of the asRNAs annotated in H. salinarum belong to genes with an ortholog in Haloferax volcanii, in which an aTSS could be identified with positional equivalence. This shows that most asRNAs are not conserved between these halophilic archaea.<br/>
 </details><br/>
 
 ---
@@ -287,6 +302,21 @@ Invading genetic elements pose a constant threat to prokaryotic survival, requir
 
 ---
 
+*Limited Cross-Complementation Between Haloferax volcanii PilB1-C1 and PilB3-C3 Paralogs*<br/>
+Legerme, Georgio; Pohlschroder, Mechthild<br/>
+**2019**<br/>
+Frontiers in Microbiology 10()<br/>
+10.3389/fmicb.2019.00700
+<details>
+<summary>Abstract and Links</summary>
+
+[Link to Publication](https://www.frontiersin.org/article/10.3389/fmicb.2019.00700)<br/>
+[Citation](https://github.com/halophiles/halowiki//tree/master/publications/Others/Legerme2019FrontMicrobiol.ris)<br/>
+Type IV pili are evolutionarily conserved cell surface filaments that promote surface adhesion and cell aggregation providing bacteria and archaea protection from a variety of stress conditions. In fact, prokaryotic genomes frequently contain several copies of the core biosynthesis genes, pilB and pilC, encoding an ATPase and membrane anchor, respectively. Recent phylogenetic analyses suggest that in haloarchaea, a subset of pilB-C paralogs, such as the Haloferax volcanii pilB1-C1, were gained via horizontal transfer from the crenarchaea, while the co-regulated type IV pilus subunits, the pilins, evolved by duplication, followed by diversification of the ancestral euryarchaeal pilins. Here, we report the identification of an H. volcanii pilB1 transposon mutant that exhibits an adhesion defect in defined media. A similar defect observed in an H. volcanii ∆pilB1-C1 strain can be rescued by expressing pilB1-C1 in trans. However, these proteins cannot rescue the severe adhesion defect of a previously reported ∆pilB3-C3 strain. Conversely, pilB3-C3, which are not predicted to have been laterally transferred, expressed in trans can rescue the adhesion defect of a ∆pilB1-C1 strain. This cross-complementation supports the proposed hybrid origin of the operon containing pilB1-C1 and shows that at least certain euryarchaeal PilB paralogs can work with different pilin sets. Efficient recognition of the euryarchaeal pilins by the crenarchaeal PilB1-C1 may have required some degree of pilin modification, but perhaps the modifications were minor enough that PilB3 recognition of these pilins was not precluded, resulting in modular evolution and an extensive combinatorial diversity that allows for adaptation to a variety of stress conditions and attachment to varied surfaces.<br/>
+</details><br/>
+
+---
+
 *Polyploidy in halophilic archaea: regulation, evolutionary advantages, and gene conversion.*<br/>
 Ludt K; Soppa J<br/>
 **2019**<br/>
@@ -298,21 +328,6 @@ Biochem. Soc. Trans. 47(3)<br/>
 [Link to Publication](https://ncbi.nlm.nih.gov/pubmed/31189733)<br/>
 [Citation]()<br/>
 All analyzed haloarachea are polyploid. In addition, haloarchaea contain more than one type of chromosome, and thus the gene dosage can be regulated independently on different replicons. Haloarchaea and several additional archaea have more than one replication origin on their major chromosome, in stark contrast with bacteria, which have a single replication origin. Two of these replication origins of <br/>
-</details><br/>
-
----
-
-*Limited Cross-Complementation Between *<br/>
-Legerme G; Pohlschroder M<br/>
-**2019**<br/>
-Front Microbiol 10(None)<br/>
-10.3389/fmicb.2019.00700
-<details>
-<summary>Abstract and Links</summary>
-
-[Link to Publication](https://ncbi.nlm.nih.gov/pubmed/31068907)<br/>
-[Citation]()<br/>
-Type IV pili are evolutionarily conserved cell surface filaments that promote surface adhesion and cell aggregation providing bacteria and archaea protection from a variety of stress conditions. In fact, prokaryotic genomes frequently contain several copies of the core biosynthesis genes, <br/>
 </details><br/>
 
 ---
@@ -482,17 +497,17 @@ Ubiquitin-like protein (Ubl) ligation is common to diverse archaea and targets m
 
 ---
 
-*Structural Characterization of the Xi Class Glutathione Transferase From the Haloalkaliphilic Archaeon *<br/>
-Di Matteo A; Federici L; Masulli M; Carletti E; Santorelli D; Cassidy J; Paradisi F; Di Ilio C; Allocati N<br/>
+*Structural Characterization of the Xi Class Glutathione Transferase From the Haloalkaliphilic Archaeon Natrialba magadii*<br/>
+Di Matteo, Adele; Federici, Luca; Masulli, Michele; Carletti, Erminia; Santorelli, Daniele; Cassidy, Jennifer; Paradisi, Francesca; Di Ilio, Carmine; Allocati, Nerino<br/>
 **2019**<br/>
-Front Microbiol 10(None)<br/>
+Frontiers in Microbiology 10()<br/>
 10.3389/fmicb.2019.00009
 <details>
 <summary>Abstract and Links</summary>
 
-[Link to Publication](https://ncbi.nlm.nih.gov/pubmed/30713525)<br/>
-[Citation]()<br/>
-Xi class glutathione transferases (GSTs) are a recently identified group, within this large superfamily of enzymes, specifically endowed with glutathione-dependent reductase activity on glutathionyl-hydroquinone. Enzymes belonging to this group are widely distributed in bacteria, fungi, and plants but not in higher eukaryotes. Xi class GSTs are also frequently found in archaea and here we focus on the enzyme produced by the extreme haloalkaliphilic archaeon <br/>
+[Link to Publication](https://www.frontiersin.org/article/10.3389/fmicb.2019.00009)<br/>
+[Citation](https://github.com/halophiles/halowiki//tree/master/publications/Others/DiMatteo2019FrontMicrobiol.ris)<br/>
+Xi class glutathione transferases (GSTs) are a recently identified group, within this large superfamily of enzymes, specifically endowed with glutathione-dependent reductase activity on glutathionyl-hydroquinone. Enzymes belonging to this group are widely distributed in bacteria, fungi, and plants but not in higher eukaryotes. Xi class GSTs are also frequently found in archaea and here we focus on the enzyme produced by the extreme haloalkaliphilic archaeon Natrialba magadii (NmGHR). We investigated its function and stability and determined its 3D structure in the apo form by X-ray crystallography. NmGHR displays the same fold of its mesophilic counterparts, is enriched in negatively charged residues, which are evenly distributed along the surface of the protein, and is characterized by a peculiar distribution of hydrophobic residues. A distinctive feature of haloalkaliphilic archaea is their preference for γ-glutamyl-cysteine over glutathione as a reducing thiol. Indeed we found that the N. magadii genome lacks a gene coding for glutathione synthase. Analysis of NmGHR structure suggests that the thiol binding site (G-site) of the enzyme is well suited for hosting γ-glutamyl-cysteine.<br/>
 </details><br/>
 
 ---
@@ -527,17 +542,17 @@ Protein synthesis is a complex and highly coordinated process requiring many dif
 
 ---
 
-*Sialic Acid-Like Sugars in Archaea: Legionaminic Acid Biosynthesis in the Halophile *<br/>
-Zaretsky M; Roine E; Eichler J<br/>
+*Sialic Acid-Like Sugars in Archaea: Legionaminic Acid Biosynthesis in the Halophile Halorubrum sp. PV6*<br/>
+Zaretsky, Marianna; Roine, Elina; Eichler, Jerry<br/>
 **2018**<br/>
-Front Microbiol 9(None)<br/>
+Frontiers in Microbiology 9()<br/>
 10.3389/fmicb.2018.02133
 <details>
 <summary>Abstract and Links</summary>
 
-[Link to Publication](https://ncbi.nlm.nih.gov/pubmed/30245679)<br/>
-[Citation]()<br/>
-N-glycosylation is a post-translational modification that occurs in all three domains. In Archaea, however, N-linked glycans present a degree of compositional diversity not observed in either Eukarya or Bacteria. As such, it is surprising that nonulosonic acids (NulOs), nine-carbon sugars that include sialic acids, pseudaminic acids, and legionaminic acids, are routinely detected as components of protein-linked glycans in Eukarya and Bacteria but not in Archaea. In the following, we report that the N-linked glycan attached to the S-layer glycoprotein of the haloarchaea <br/>
+[Link to Publication](https://www.frontiersin.org/article/10.3389/fmicb.2018.02133)<br/>
+[Citation](https://github.com/halophiles/halowiki//tree/master/publications/Others/Zaretsky2018FrontMicrobiol.ris)<br/>
+N-glycosylation is a post-translational modification that occurs in all three domains. In Archaea, however, N-linked glycans present a degree of compositional diversity not observed in either Eukarya or Bacteria. As such, it is surprising that nonulosonic acids (NulOs), nine-carbon sugars that include sialic acids, pseudaminic acids, and legionaminic acids, are routinely detected as components of protein-linked glycans in Eukarya and Bacteria but not in Archaea. In the following, we report that the N-linked glycan attached to the S-layer glycoprotein of the haloarchaea Halorubrum sp. PV6 includes an N-formylated legionaminic acid. Analysis of the Halorubrum sp. PV6 genome led to the identification of sequences predicted to comprise the legionaminic acid biosynthesis pathway. The transcription of pathway genes was confirmed, as was the co-transcription of several of these genes. In addition, the activities of LegI, which catalyzes the condensation of 2,4-di-N-acetyl-6-deoxymannose and phosphoenolpyruvate to generate legionaminic acid, and LegF, which catalyzes the addition of cytidine monophosphate (CMP) to legionaminic acid, both heterologously expressed in Haloferax volcanii, were demonstrated. Further genome analysis predicts that the genes encoding enzymes of the legionaminic acid biosynthetic pathway are clustered together with sequences seemingly encoding components of the N-glycosylation pathway in this organism. In defining the first example of a legionaminic acid biosynthesis pathway in Archaea, the findings reported here expand our insight into archaeal N-glycosylation, an almost universal post-translational modification in this domain of life.<br/>
 </details><br/>
 
 ---
@@ -613,6 +628,21 @@ Genes (Basel) 9(3)<br/>
 [Link to Publication](https://ncbi.nlm.nih.gov/pubmed/29495512)<br/>
 [Citation]()<br/>
 DNA methyltransferases (MTases), which catalyze the methylation of adenine and cytosine bases in DNA, can occur in bacteria and archaea alongside cognate restriction endonucleases (REases) in restriction-modification (RM) systems or independently as orphan MTases. Although DNA methylation and MTases have been well-characterized in bacteria, research into archaeal MTases has been limited. A previous study examined the genomic DNA methylation patterns (methylome) of the halophilic archaeon <br/>
+</details><br/>
+
+---
+
+*Characterization of Copy Number Control of Two &lt;span class=&quot;named-content genus-species&quot; id=&quot;named-content-1&quot;&gt;Haloferax volcanii&lt;/span&gt; Replication Origins Using Deletion Mutants and Haloarchaeal Artificial Chromosomes*<br/>
+Maurer, Sandy; Ludt, Katharina; Soppa, Jörg<br/>
+**2018**<br/>
+J. Bacteriol. 200(1)<br/>
+10.1128/JB.00517-17
+<details>
+<summary>Abstract and Links</summary>
+
+[Link to Publication](http://jb.asm.org/content/200/1/e00517-17.abstract)<br/>
+[Citation](https://github.com/halophiles/halowiki//tree/master/publications/Others/Maurer2017JBact.ris)<br/>
+Haloferax volcanii is polyploid and contains about 20 genome copies under optimal conditions. However, the chromosome copy number is highly regulated and ranges from two during phosphate starvation to more than 40 under conditions of phosphate surplus. The aim of this study was the characterization of the influence of two replication origins on the genome copy number. The origin repeats and the genes encoding origin recognition complex (ORC) proteins were deleted. The core origin oriC1-orc1 (ori1) deletion mutant had a lower genome copy number and a higher level of fitness than the wild type, in stark contrast to the oriC2-orc5 (ori2) deletion mutant. The genes adjacent to ori1 could not be deleted, and thus, at least two of them are probably essential, while deletion of the genes adjacent to ori2 was possible. Various fragments of and around the origins were cloned into a suicide plasmid to generate haloarchaeal artificial chromosomes (HACs). The copy number of the oriC1-orc1 HAC was much higher than that of the oriC2-orc5 HAC. The addition of adjacent genes influenced both the HAC copy number and the chromosome copy number. The results indicate that the origins of H. volcanii are not independent but that the copy number is regulated via a network of genes around the origins.IMPORTANCE Several species of archaea have more than one origin of replication on their major chromosome and are thus the only known prokaryotic species that allow the analysis of the evolution of multiorigin replication. The widely studied Haloferax volcanii H26 strain has a major chromosome with four origins of replication. Two origins, ori1 and ori2, were chosen for an in-depth analysis using deletion mutants and haloarchaeal artificial chromosomes. The analysis was not restricted to the core origin regions; origin-adjacent genes were also included. Because H. volcanii is polyploid, the effects on the chromosome copy number were of specific importance. The results revealed extreme differences between the two origins.<br/>
 </details><br/>
 
 ---
@@ -782,17 +812,17 @@ Nucleases play important roles in nucleic acid metabolism. Some archaea encode a
 
 ---
 
-*Divergent Roles of RPA Homologs of the Model Archaeon *<br/>
-Evans JJ; Gygli PE; McCaskill J; DeVeaux LC<br/>
+*Divergent Roles of RPA Homologs of the Model Archaeon Halobacterium salinarum in Survival of DNA Damage*<br/>
+Evans, J. Jessica; Gygli, E. Patrick; McCaskill, Julienne; DeVeaux, C. Linda<br/>
 **2018**<br/>
-Genes (Basel) 9(4)<br/>
+Genes 9(4)<br/>
 10.3390/genes9040223
 <details>
 <summary>Abstract and Links</summary>
 
-[Link to Publication](https://ncbi.nlm.nih.gov/pubmed/29677156)<br/>
-[Citation]()<br/>
-The haloarchaea are unusual in possessing genes for multiple homologs to the ubiquitous single-stranded DNA binding protein (SSB or replication protein A, RPA) found in all three domains of life. <br/>
+[Link to Publication](https://www.mdpi.com/2073-4425/9/4/223)<br/>
+[Citation](https://github.com/halophiles/halowiki//tree/master/publications/Others/Evans2018Genes.ris)<br/>
+The haloarchaea are unusual in possessing genes for multiple homologs to the ubiquitous single-stranded DNA binding protein (SSB or replication protein A, RPA) found in all three domains of life. Halobacterium salinarum contains five homologs: two are eukaryotic in organization, two are prokaryotic and are encoded on the minichromosomes, and one is uniquely euryarchaeal. Radiation-resistant mutants previously isolated show upregulation of one of the eukaryotic-type RPA genes. Here, we have created deletions in the five RPA operons. These deletion mutants were exposed to DNA-damaging conditions: ionizing radiation, UV radiation, and mitomycin C. Deletion of the euryarchaeal homolog, although not lethal as in Haloferax volcanii, causes severe sensitivity to all of these agents. Deletion of the other RPA/SSB homologs imparts a variable sensitivity to these DNA-damaging agents, suggesting that the different RPA homologs have specialized roles depending on the type of genomic insult encountered.<br/>
 </details><br/>
 
 ---
@@ -962,6 +992,21 @@ N-Glycosylation, the covalent linkage of glycans to select Asn residues of targe
 
 ---
 
+*Cell Surface Glycosylation Is Required for Efficient Mating of Haloferax volcanii*<br/>
+Shalev, Yarden; Turgeman-Grott, Israela; Tamir, Adi; Eichler, Jerry; Gophna, Uri<br/>
+**2017**<br/>
+Frontiers in microbiology 8()<br/>
+10.3389/fmicb.2017.01253
+<details>
+<summary>Abstract and Links</summary>
+
+[Link to Publication](https://www.ncbi.nlm.nih.gov/pubmed/28725221)<br/>
+[Citation](https://github.com/halophiles/halowiki//tree/master/publications/Others/Shalev2017FrontMicrobiol.ris)<br/>
+Halophilic archaea use a fusion-based mating system for lateral gene transfer across cells, yet the molecular mechanisms involved remain unknown. Previous work implied that cell fusion involves cell-cell recognition since fusion occurs more efficiently between cells from the same species. Long believed to be restricted only to Eukarya, it is now known that cells of all three domains of life perform N-glycosylation, the covalent attachment of glycans to select target asparagine residues in proteins, and that this post-translational modification is common for archaeal cell surface proteins. Here, we show that differences in glycosylation of the Haloferax volcanii surface-layer glycoprotein, brought about either by changing medium salinity or by knocking out key glycosylation genes, reduced mating success. Thus, different glycosylation patterns are likely to underlie mating preference in halophilic archaea, contributing to speciation processes.<br/>
+</details><br/>
+
+---
+
 *Ribosome surface properties may impose limits on the nature of the cytoplasmic proteome.*<br/>
 Schavemaker PE; Śmigiel WM; Poolman B<br/>
 **2017**<br/>
@@ -988,21 +1033,6 @@ femsle/fnx140
 [Link to Publication](https://ncbi.nlm.nih.gov/pubmed/28854683)<br/>
 [Citation]()<br/>
 Haloferax volcanii degrades the pentoses D-xylose and L-arabinose via an oxidative pathway to α-ketoglutarate as an intermediate. The initial dehydrogenases of the pathway, D-xylose dehydrogenase (XDH) and L-arabinose dehydrogenase (L-AraDH) catalyze the NADP+ dependent D-xylose and L-arabinose oxidation. It is shown here that the pentoses are oxidized to the corresponding lactones, D-xylono-γ-lactone and L-arabino-γ-lactone, rather than to the respective sugar acids. A putative lactonase gene, xacC, located in genomic vicinity of XDH and L-AraDH, was found to be transcriptionally upregulated by both D-xylose and L-arabinose mediated by the pentose-specific regulator XacR. The recombinant lactonase catalyzed the hydrolysis of D-xylono-γ-lactone and L-arabino-γ-lactone. This is the first report of a functional lactonase involved in sugar catabolism in the domain of archaea.<br/>
-</details><br/>
-
----
-
-*Cell Surface Glycosylation Is Required for Efficient Mating of *<br/>
-Shalev Y; Turgeman-Grott I; Tamir A; Eichler J; Gophna U<br/>
-**2017**<br/>
-Front Microbiol 8(None)<br/>
-10.3389/fmicb.2017.01253
-<details>
-<summary>Abstract and Links</summary>
-
-[Link to Publication](https://ncbi.nlm.nih.gov/pubmed/28725221)<br/>
-[Citation]()<br/>
-Halophilic archaea use a fusion-based mating system for lateral gene transfer across cells, yet the molecular mechanisms involved remain unknown. Previous work implied that cell fusion involves cell-cell recognition since fusion occurs more efficiently between cells from the same species. Long believed to be restricted only to Eukarya, it is now known that cells of all three domains of life perform N-glycosylation, the covalent attachment of glycans to select target asparagine residues in proteins, and that this post-translational modification is common for archaeal cell surface proteins. Here, we show that differences in glycosylation of the <br/>
 </details><br/>
 
 ---
@@ -1052,17 +1082,17 @@ Halophilic archaea often inhabit environments with limited oxygen, and many prod
 
 ---
 
-*Archaeal Persisters: Persister Cell Formation as a Stress Response in *<br/>
-Megaw J; Gilmore BF<br/>
+*Archaeal Persisters: Persister Cell Formation as a Stress Response in Haloferax volcanii*<br/>
+Megaw, Julianne; Gilmore, Brendan F.<br/>
 **2017**<br/>
-Front Microbiol 8(None)<br/>
+Frontiers in Microbiology 8()<br/>
 10.3389/fmicb.2017.01589
 <details>
 <summary>Abstract and Links</summary>
 
-[Link to Publication](https://ncbi.nlm.nih.gov/pubmed/28871247)<br/>
-[Citation]()<br/>
-Persister cells are phenotypic variants within a microbial population, which are dormant and transiently tolerant to stress. Persistence has been studied extensively in bacteria, and in eukaryotes to a limited extent, however, it has never been observed in archaea. Using the model haloarchaeon, <br/>
+[Link to Publication](https://www.frontiersin.org/article/10.3389/fmicb.2017.01589)<br/>
+[Citation](https://github.com/halophiles/halowiki//tree/master/publications/Others/Megaw2017FrontMicrobiol.ris)<br/>
+Persister cells are phenotypic variants within a microbial population, which are dormant and transiently tolerant to stress. Persistence has been studied extensively in bacteria, and in eukaryotes to a limited extent, however, it has never been observed in archaea. Using the model haloarchaeon, Haloferax volcanii DS2, we demonstrated persister cell formation in this domain, with time-kill curves exhibiting a characteristic biphasic pattern following starvation or exposure to lethal concentrations of various biocidal compounds. Repeated challenges of surviving cells showed that, as with bacteria, persister formation in H. volcanii was not heritable. Additionally, as previously shown with bacteria, persister formation in H. volcanii was suppressed by exogenous indole. The addition of spent culture media to assays conducted on planktonic cells showed that H. volcanii-conditioned media stimulated persistence, whereas conditioned media of other haloarchaea or halophilic bacteria did not, suggesting the involvement of a species-specific signal. Using a TLC overlay assay, the quorum sensing bioreporter Agrobacterium tumefaciens ATCC BAA-2240 detected the presence of C<sub>4</sub> and C<sub>6</sub> acyl homoserine lactone-like signal molecules in a H. volcanii culture extract. While synthetic bacterial AHLs did not induce persistence, this is potentially due to structural differences between bacterial and archaeal signals, and does not discount a quorum sensing component in haloarchaeal persister formation. The observation of persister cell formation by this haloarchaeon may provide some insights into the survival of these organisms in stressful or dynamic environments.<br/>
 </details><br/>
 
 ---
@@ -1187,17 +1217,17 @@ An alcohol dehydrogenase from the halophilic archaeon Haloferax volcanii (HvADH2
 
 ---
 
-*Succinyl-CoA:Mesaconate CoA-Transferase and Mesaconyl-CoA Hydratase, Enzymes of the Methylaspartate Cycle in *<br/>
-Borjian F; Johnsen U; Schönheit P; Berg IA<br/>
+*Succinyl-CoA:Mesaconate CoA-Transferase and Mesaconyl-CoA Hydratase, Enzymes of the Methylaspartate Cycle in Haloarcula hispanica*<br/>
+Borjian, Farshad; Johnsen, Ulrike; Schönheit, Peter; Berg, Ivan A.<br/>
 **2017**<br/>
-Front Microbiol 8(None)<br/>
+Frontiers in Microbiology 8()<br/>
 10.3389/fmicb.2017.01683
 <details>
 <summary>Abstract and Links</summary>
 
-[Link to Publication](https://ncbi.nlm.nih.gov/pubmed/28932214)<br/>
-[Citation]()<br/>
-Growth on acetate or other acetyl-CoA-generating substrates as a sole source of carbon requires an anaplerotic pathway for the conversion of acetyl-CoA into cellular building blocks. Haloarchaea (class <br/>
+[Link to Publication](https://www.frontiersin.org/article/10.3389/fmicb.2017.01683)<br/>
+[Citation](https://github.com/halophiles/halowiki//tree/master/publications/Others/Borjian2017FrontMicrobiol.ris)<br/>
+Growth on acetate or other acetyl-CoA-generating substrates as a sole source of carbon requires an anaplerotic pathway for the conversion of acetyl-CoA into cellular building blocks. Haloarchaea (class Halobacteria) possess two different anaplerotic pathways, the classical glyoxylate cycle and the novel methylaspartate cycle. The methylaspartate cycle was discovered in Haloarcula spp. and operates in ∼40% of sequenced haloarchaea. In this cycle, condensation of one molecule of acetyl-CoA with oxaloacetate gives rise to citrate, which is further converted to 2-oxoglutarate and then to glutamate. The following glutamate rearrangement and deamination lead to mesaconate (methylfumarate) that needs to be activated to mesaconyl-C1-CoA and hydrated to β-methylmalyl-CoA. The cleavage of β-methylmalyl-CoA results in the formation of propionyl-CoA and glyoxylate. The carboxylation of propionyl-CoA and the condensation of glyoxylate with another acetyl-CoA molecule give rise to two C<sub>4</sub>-dicarboxylic acids, thus regenerating the initial acetyl-CoA acceptor and forming malate, its final product. Here we studied two enzymes of the methylaspartate cycle from Haloarcula hispanica, succinyl-CoA:mesaconate CoA-transferase (mesaconate CoA-transferase, Hah_1336) and mesaconyl-CoA hydratase (Hah_1340). Their genes were heterologously expressed in Haloferax volcanii, and the corresponding enzymes were purified and characterized. Mesaconate CoA-transferase was specific for its physiological substrates, mesaconate and succinyl-CoA, and produced only mesaconyl-C1-CoA and no mesaconyl-C4-CoA. Mesaconyl-CoA hydratase had a 3.5-fold bias for the physiological substrate, mesaconyl-C1-CoA, compared to mesaconyl-C4-CoA, and virtually no activity with other tested enoyl-CoA/3-hydroxyacyl-CoA compounds. Our results further prove the functioning of the methylaspartate cycle in haloarchaea and suggest that mesaconate CoA-transferase and mesaconyl-CoA hydratase can be regarded as characteristic enzymes of this cycle.<br/>
 </details><br/>
 
 ---
@@ -1625,6 +1655,21 @@ J. Microbiol. Methods 118(None)<br/>
 [Link to Publication](https://ncbi.nlm.nih.gov/pubmed/26341610)<br/>
 [Citation]()<br/>
 A variety of protein expression tags with different biochemical properties has been used to enhance the yield and solubility of recombinant proteins. Ubiquitin, SUMO (small ubiquitin-like modifier) and prokaryotic ubiquitin like MoaD (molybdopterin synthase, small subunit) fusion tags are getting more popular because of their small size. In this paper we report on the use of ubiquitin-like small archaeal modifier proteins (SAMPs) as fusion tags since they proved to increase expression yield, stability and solubility in our experiments. Equally important, they did not co-purify with proteins of the expression host and there was information that their specific JAB1/MPN/Mov34 metalloenzyme (JAMM) protease can recognize the C-terminal VSGG sequence when SAMPs fused, either branched or linearly to target proteins, and cleave it specifically. SAMPs and JAMM proteases from Haloferax volcanii, Thermoplasma acidophilum, Methanococcoides burtonii and Nitrosopumilus maritimus were selected, cloned, expressed heterologously in Escherichia coli and tested as fusion tags and cleaving proteases, respectively. Investigated SAMPs enhanced protein expression and solubility on a wide scale. T. acidophilum SAMPs Ta0895 and Ta01019 were the best performing tags and their effect was comparable to the widely used maltose binding protein (MBP) and N utilization substance protein A (NusA) tags. Moreover, H. volcanii SAMP Hvo_2619 contribution was mediocre, whereas M. burtonii Mbur_1415 could not be expressed. Out of four investigated JAMM proteases, only Hvo_2505 could cleave fusion tags. Interestingly, it was found active not only on its own partner substrate Hvo_2619, but it also cleaved off Ta0895. <br/>
+</details><br/>
+
+---
+
+*Preface to the proceedings of Halophiles 2013*<br/>
+Papke, R. Thane<br/>
+**2015**<br/>
+Frontiers in Microbiology 6()<br/>
+10.3389/fmicb.2015.00341
+<details>
+<summary>Abstract and Links</summary>
+
+[Link to Publication](https://www.frontiersin.org/article/10.3389/fmicb.2015.00341)<br/>
+[Citation](https://github.com/halophiles/halowiki//tree/master/publications/Others/Papke2015FrontMicrobiol.ris)<br/>
+<br/>
 </details><br/>
 
 ---
